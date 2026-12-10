@@ -9,3 +9,17 @@
    - 폭력은 TV 사극 수준(실루엣·소리·컷어웨이), 피·직접 묘사는 피한다 (노출 제한 방지).
 3. 형식: 실사 사극, 9:16, 61초 이상, 한국어 음성 + 한글 자막 + 작은 영어 자막, 영상 모델 Happy Wan.
 4. 업로드: 유튜브·인스타·틱톡 모두 AI 생성 표시를 켠다.
+
+## 5. 설치된 스킬은 영상 제작 단계마다 알아서 모두 활용한다 (사용자 지시, 2026-12-10)
+쓸 수 있는 스킬은 묻지 않고 해당 단계에서 사용한다. 단계별 기본 매핑:
+- 기획·대본: `youtube` (훅 1~3초, 유지율 대본, shorts 패키지), `superpowers:brainstorming` (아이디어 확장)
+- 역사 고증: `crash-out` (사기·삼국사기 등 원전 대조, 틀린 주장 제거)
+- 연출·스토리보드: `video` (smixs AI 감독: 극적 구조, 카메라·조명, 유지율, 인물 연속성)
+- 영상 프롬프트: `video-prompting` (Wan 계열 프롬프트, 캐릭터 시트로 얼굴 일관성)
+- 인물·스틸 이미지: `image` (smixs), 캐릭터 시트
+- 사운드: `earshot` (효과음·앰비언스 제작, 음성/믹스 청취 검수), `real-sound` (실제 녹음 효과음·음악)
+- 편집: ffmpeg 파이프라인, 필요 시 OpenMontage
+- 최종 검수: `watch` (완성본 시청 확인), `superpowers:verification-before-completion`
+- 캡션·제목: `youtube` 메타데이터, `ig-caption`, `ig-human` (AI 티 제거)
+- 썸네일·채널 아트: `aura-farming`
+- 성과 분석: `youtube` analyze, `ig-audit`, Windsor 데이터
