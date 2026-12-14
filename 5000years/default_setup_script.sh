@@ -69,7 +69,7 @@ pinned_copy https://github.com/smixs/visual-skills.git 1ec71a06ad3c650c70a65f705
 pinned_copy https://github.com/square-zero-labs/video-prompting-skill.git 79ecf65e696733670850cc3fe15e0c844e47bdeb video-prompting
 pinned_copy https://github.com/AgriciDaniel/claude-youtube.git 84c3fa6805200632fadb4fe2795ef265511271c7 skills/claude-youtube
 r="$HOME/.claude/CLAUDE.md"; touch "$r"  # 12+13. Standing rules the user set (added once each)
-grep -q "THUMBNAIL WITH" "$r" || printf '%s\n' "" "## THUMBNAIL WITH EVERY VIDEO (user rule 2026-12-14)" "Make a curiosity thumbnail with the sample stills; user OKs both first." >> "$r"
+grep -q "STANDARD WORKFLOW" "$r" || printf '%s\n' "" "## THUMBNAIL + STANDARD WORKFLOW (user rule 2026-12-14)" "Thumbnail with stills, user OKs first. 오천년: follow 5000years/WORKFLOW.md (ep4 v3 method)." >> "$r"
 grep -q "GURI & RIRI WATERMARK" "$r" || printf '%s\n' "" "## GURI & RIRI WATERMARK (fixed by the user 2026-12-08)" \
  "GURI & RIRI ONLY: never put this @riri_love_guri watermark on videos for any other channel (e.g. 오천년 비하인드)." \
  "Every Guri & Riri reel gets the anti-repost watermark \"@riri_love_guri\" before posting, always in the same spot:" \
