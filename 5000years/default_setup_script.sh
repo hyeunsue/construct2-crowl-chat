@@ -55,16 +55,14 @@ if ! craft-anything-cli --version 2>/dev/null | grep -q " 0.6.1$"; then t=$(mkte
     && ln -sf "$HOME/.local/opt/craft-anything/bin/craft-anything-cli" "$HOME/.local/bin/craft-anything-cli"
   rm -rf "$t"; fi
 craft-anything-cli setup --client claude_code --yes >/dev/null 2>&1 || true
-# 10. caveman v5.1.0 plugin (pinned commits), installed as Claude Code plugins
 plugin_pin() {  # plugin_pin DIR URL COMMIT PLUGIN@MARKETPLACE
   local d="$HOME/.claude/plugin-src/$1"
   [ "$(git -C "$d" rev-parse HEAD 2>/dev/null)" = "$3" ] || { rm -rf "$d" && mkdir -p "$HOME/.claude/plugin-src" \
     && git clone -q "$2" "$d" && git -C "$d" checkout -q "$3" || true; }
   claude plugin marketplace add "$d" >/dev/null 2>&1; claude plugin install "$4" >/dev/null 2>&1 || true
 }
-plugin_pin caveman https://github.com/juliusbrussee/caveman c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97 caveman@caveman
-# 9. superpowers removed by the user 2026-12-17: uninstall if present
-claude plugin uninstall superpowers@superpowers-dev >/dev/null 2>&1
+plugin_pin caveman https://github.com/juliusbrussee/caveman c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97 caveman@caveman  # 10. caveman v5.1.0
+claude plugin uninstall superpowers@superpowers-dev >/dev/null 2>&1  # 9. superpowers removed by user 2026-12-17
 claude plugin marketplace remove superpowers-dev >/dev/null 2>&1; rm -rf "$HOME/.claude/plugin-src/superpowers"
 # 11. Video production skills: AI film director, video-model prompting, YouTube creator (pinned commits)
 pinned_copy https://github.com/smixs/visual-skills.git 1ec71a06ad3c650c70a65f7054b0ff4b59c760e3 video image
