@@ -60,7 +60,9 @@ It is the method that made episode 4 v3. Follow every step in order. Also read R
    - 1 fps contact sheet of the whole cut
    - read every subtitle and caption against the script
    - caption readability on bright skies
-   - LUFS about -14, peak below -1 dB
+   - LUFS about -14, peak below -1 dB. One-pass loudnorm can overshoot at the start (+3 dB spike in s2ep1):
+     use a static gain to -14 LUFS measured on joined.mp4 plus alimiter, as s2ep1_assemble.py does.
+   - Clip audio: whisper often "hears" words in ambience. Check with VAD; no VAD speech means no real speech.
 
 ## 7. Deliver
 1. Send the final mp4 and the thumbnail to the user.
