@@ -28,8 +28,8 @@ Production: WORKFLOW.md. Happy Wan 720p. Face ref and scene still in every chara
 | 1 | 6 | N "강 앞에서 길이 끊겼다. 다리는 없고, 뒤에서는 추격병이 닥쳐오고 있었다." | - | Hook. Dusk. Four riders rein in hard at the edge of a wide, fast river. Horses rear. Behind them, on the ridge, torches of pursuing horsemen. | 行至淹淲水，欲渡無梁，恐爲追兵所迫 |
 | 2 | 5 | N "이 사내의 이름은 주몽. 그의 이야기는, 알 하나에서 시작된다." | 주몽 · 훗날 고구려를 세운 동명성왕 | Close-up: 주몽 looks back over his shoulder at the torches, breathing hard, jaw set. | 始祖東明聖王，姓高氏，諱朱蒙 |
 | 3 | 8 | N "『삼국사기』에 따르면, 동부여의 금와왕은 하백의 딸 유화를 방 안에 가두었다. 그런데 햇빛이 그녀를 따라다니며 비추었다." | 유화 · 하백의 딸 | Flashback, warmer grade. A dim wooden room. A single shaft of sunlight falls on 유화. She steps aside into the shadow; the light slides after her and finds her face again. | 金蛙異之，幽閉於室中。爲日所炤，引身避之，日影又逐而炤之 |
-| 4 | 6 | N "그 일로 아이를 가진 유화는, 알 하나를 낳았다. 닷 되만 한 커다란 알이었다." | - | 유화 kneels by a huge pale egg on straw, her hands around it, protective. | 因而有孕，生一卵，大如五升許 |
-| 5 | 9 | N "금와왕은 그 알을 개와 돼지에게 던져 주었다. 개도 돼지도 먹지 않았다. 길에 버리자 소와 말이 피해 갔고, 들판에 버리자 새들이 날개로 덮어 주었다." | 금와왕 · 동부여의 왕 | Montage: 금와 points coldly. Dogs and pigs sniff the egg and back away. On a dirt road, cattle and horses step around it. In a field, birds land and spread their wings over it. | 王棄之與犬豕，皆不食。又棄之路中，牛馬避之。後棄之野，鳥覆翼之 |
+| 4 | 6 | N "그 일로 아이를 가진 유화는, 알 하나를 낳았다. 다섯 되만큼이나 되는 커다란 알이었다." | - | 유화 kneels by a huge pale egg on straw, her hands around it, protective. | 因而有孕，生一卵，大如五升許 |
+| 5 | 9 | N "금와왕은 그 알을 개와 돼지에게 던져 주었다. 개도 돼지도 먹지 않았다. 길에 버리자 소와 말이 피해 갔고, 들판에 버리자 새들이 날개로 덮어 주었다." | 금와왕 · 동부여의 왕 | Montage: 금와 points coldly. Dogs and pigs sniff the egg and back away. On a dirt road, cattle and horses step around it. In a field, birds land and spread their wings over it. (Shot as 5a palace yard: dogs/pigs, 5b field: birds.) | 王棄之與犬豕，皆不食。又棄之路中，牛馬避之。後棄之野，鳥覆翼之 |
 | 6 | 7 | N "왕이 깨뜨리려 해도 깨지지 않자, 알은 어머니에게 돌아갔다. 그리고… 사내아이가 껍질을 깨고 나왔다." | - | 금와 strikes the egg; it does not crack. Later, by a warm hearth, the shell splits and a baby's hand pushes through. 유화's face in awe. | 王欲剖之，不能破，遂還其母。其母以物裹之，置於暖處，有一男兒，破殼而出 |
 | 7 | 7 | N "일곱 살에 스스로 활과 화살을 만들어, 쏘는 족족 맞혔다. 부여 말로 활 잘 쏘는 사람을, 주몽이라 했다." | - | Action. A 7-year-old with a homemade bow looses arrow after arrow; each one thuds into the center of a straw target. Eyes on the target. | 年甫七歲…自作弓矢，射之，百發百中。扶餘俗語，善射爲朱蒙 |
 | 8 | 6 | 대소 "주몽은 사람이 낳은 자가 아닙니다. 일찍 없애지 않으면, 훗날 큰 화가 될 것입니다." | 대소 · 금와왕의 맏아들 | Throne hall. 대소 bows to 금와 and says it low, eyes narrow. 금와 listens without a word. | 其長子帶素言於王曰：「朱蒙非人所生，其為人也勇，若不早圖，恐有後患，請除之。」 |
@@ -51,7 +51,8 @@ About 137 s plus the end card.
 ## Checks
 - "강 앞에서 길이 끊겼다": 欲渡無梁 (no bridge to cross). The river is 엄호수 (淹淲水). The source does not say night, so scene 1 is dusk with torches.
 - Scene 3: 금와 is king of 동부여 (國號東扶餘 under 해부루; 金蛙嗣位). The narration says 동부여.
-- Scene 4: 五升 = 닷 되.
+- Scene 4: 五升 = 다섯 되 (닷 되 was misheard by whisper as 답별, so the line was reworded).
+- Scene 10: the 유화 take had a 3 s pause between sentences, trimmed to about 0.8 s (vo/D10t).
 - Scene 7: 百發百中 is rendered "쏘는 족족 맞혔다".
 - Scene 9: the source says 甚多 ("very many"), not "the most", so the line says "아주 많이".
 - Scene 10: the dialogue drops 以汝才略，何往而不可 for length. Nothing is added.
