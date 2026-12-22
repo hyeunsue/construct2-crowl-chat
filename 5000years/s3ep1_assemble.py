@@ -25,7 +25,7 @@ SCENES = [
     N("2", [("c02", 0, 6.04, 1.0)], 5.86, 0.5,
       [("스물아홉 해 전 겨울", "Twenty-nine years earlier, in winter,", 0.0, 1.8),
        ("왕은 이미 한 번,\\N모든 것을 잃은 적이 있었다", "the king had already lost everything once.", 2.4, 5.86)]),
-    N("3", [("c03", 0.2, 8.04, 1.0)], 6.96, 0.65,
+    N("3", [("c03", 0.2, 8.04, 1.0)], 6.96, 0.5,
       [("연나라 왕 모용황의 4만 군사가", "Murong Huang, king of Yan, came with 40,000 men", 0.0, 1.95),
        ("험하고 좁은 남쪽 길로\\N쳐들어왔다", "by the steep, narrow southern road.", 1.95, 4.4),
        ("정예병 5만은,\\N북쪽 길에 가 있었다", "Goguryeo's 50,000 best troops were on the northern road.", 4.5, 6.96)], extra=0.4),
@@ -57,7 +57,7 @@ SCENES = [
      [("적이 많아 보여도,\\N숫자만 채운 군사입니다", "They look many, but most are there to fill the ranks.", 0.3, 3.9),
       ("날랜 자들은 붉은 깃발뿐입니다", "Only the men under the red banners can fight.", 4.1, 6.6),
       ("그들만 먼저 깨뜨리면,\\N나머지는 저절로 무너집니다", "Break them first, and the rest will collapse.", 6.85, 10.3)]),
-    N("12", [("c12", 0, 8.04, 1.0)], 4.5, 0.75,
+    N("12", [("c12", 0, 8.04, 1.0)], 4.5, 0.9,
       [("태자는 붉은 깃발만 노렸다", "The prince went straight for the red banners.", 0.0, 1.72),
        ("붉은 깃발이 꺾이자,\\N대군이 무너졌다", "The red banners fell, and the great army broke.", 1.9, 4.5)], off=2.3, extra=0.8),
     ("13", [("c13", 0, 11.04, 1.0)], 11.0, "D", None, 0, 1.0,
@@ -156,6 +156,8 @@ for sid, segs, d, kind, voice, off, amb, chunks in SCENES:
         run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-map", "[a]",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", p])
     parts.append(p)
+    if not ONLY and abs(dur(p) - d) > 0.1:
+        sys.exit(f"part {sid} is {dur(p):.2f}s, planned {d}s: rebuild it")
     base = t0 + (off if kind == "N" else 0)
     sc = 1 / TEMPO if kind == "N" else 1.0
     for k, e, cs, ce in chunks:
