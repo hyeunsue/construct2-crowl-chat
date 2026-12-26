@@ -62,6 +62,9 @@ It is the method that made episode 4 v3. Follow every step in order. Also read R
    - caption readability on bright skies
    - LUFS about -14, peak below -1 dB. One-pass loudnorm can overshoot at the start (+3 dB spike in s2ep1):
      use a static gain to -14 LUFS measured on joined.mp4 plus alimiter, as s2ep1_assemble.py does.
+   - Join picture and sound separately, as s3ep3_assemble.py does. Copying the parts together (`concat -c copy` with AAC)
+     let the sound slip about 0.02 s per scene: 0.6 s behind the subtitles and 0.3 s behind the lips after 24 scenes.
+     Use s3ep3_assemble.py as the template from now on.
    - Clip audio: whisper often "hears" words in ambience. Check with VAD; no VAD speech means no real speech.
 
 ## 7. Deliver
